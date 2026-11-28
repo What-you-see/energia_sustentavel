@@ -1,6 +1,9 @@
 # energia_sustentavel
 # Contribuição: Soluções em Energias Renováveis e Sustentáveis — Citizen Assist AI
 
+Nome: Pedro Vianna de Toledo Barros
+RM:570747
+
 ## 1. Identificação da Contribuição
 Este módulo apresenta a contribuição da disciplina Soluções em Energias Renováveis e Sustentáveis ao projeto Citizen Assist AI, sem necessidade de hardware físico.
 
