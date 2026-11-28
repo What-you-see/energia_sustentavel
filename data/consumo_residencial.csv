@@ -1,0 +1,4 @@
+cenario,descricao,consumo_mensal_kwh,tarifa_kwh_brl,custo_estimado_investimento_brl,fator_emissao_kgco2_kwh,observacao_dado
+base,Consumo residencial mensal de referencia (perfil urbano),250.0,0.90,0.0,0.085,Estimativa didatica calibrada com faixa residencial EPE/ANEEL (dado estimado/ajustado)
+eficiencia,Otimizacao de uso e equipamentos eficientes (LED e ajustes de carga),195.0,0.90,450.0,0.085,Reducao estimada de 22% no consumo mensal sem obra estrutural
+solar_fotovoltaica,Compensacao parcial via sistema solar fotovoltaico residencial,90.0,0.90,6500.0,0.085,Consumo residual da rede apos geracao solar estimada (estimativa sujeita a irradiacao e regras de compensacao)
